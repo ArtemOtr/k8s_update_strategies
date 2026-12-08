@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: coursework-app
+  namespace: coursework
+
+spec:
+  type: NodePort
+
+  selector:
+    app: coursework-app
+
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+      nodePort: 30080

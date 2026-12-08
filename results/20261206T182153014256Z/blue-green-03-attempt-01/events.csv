@@ -1,0 +1,5 @@
+timestamp,elapsed_seconds,event,detail
+2026-12-06T18:33:08.646+00:00,0.000461,load_started,
+2026-12-06T18:33:38.650+00:00,30.001135,update_requested,blue-green
+2026-12-06T18:35:15.179+00:00,126.528928,load_finished,
+2026-12-06T18:35:19.145+00:00,130.480373,trial_error,

@@ -1,0 +1,582 @@
+{
+  "trials": [
+    {
+      "name": "baseline-00-attempt-01",
+      "strategy": "baseline",
+      "repeat": 0,
+      "attempt": 1,
+      "directory": "baseline-00-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-14-45-910376Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 900
+      },
+      "errors": {},
+      "p95_ms": 21.58204999999999,
+      "resource_samples": 90,
+      "complete_resource_samples": 90,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 38.418,
+      "cpu_max_millicores": 490.2,
+      "cpu_median_millicores": 74.36,
+      "max_metric_age_s": 22.057
+    },
+    {
+      "name": "recreate-01-attempt-01",
+      "strategy": "recreate",
+      "repeat": 1,
+      "attempt": 1,
+      "directory": "recreate-01-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-16-36-629136Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 710,
+      "failed": 190,
+      "skipped": 0,
+      "outage_estimate_s": 19.001,
+      "error_series": 1,
+      "versions": {
+        "v1": 305,
+        "v2": 405
+      },
+      "errors": {
+        "ConnectError": 27,
+        "timeout": 163
+      },
+      "p95_ms": 21.136499999999998,
+      "first_v2_after_update_s": 19.515,
+      "resource_samples": 90,
+      "complete_resource_samples": 74,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 37.863,
+      "cpu_max_millicores": 498.916,
+      "cpu_median_millicores": 156.228,
+      "max_metric_age_s": 24.695,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 498.916,
+          "memory_median_mib": 32.719,
+          "memory_max_mib": 37.68
+        },
+        "обновление": {
+          "samples": 4,
+          "cpu_median_millicores": 156.228,
+          "memory_median_mib": 37.391,
+          "memory_max_mib": 37.68
+        },
+        "после": {
+          "samples": 40,
+          "cpu_median_millicores": 72.496,
+          "memory_median_mib": 37.664,
+          "memory_max_mib": 37.863
+        }
+      }
+    },
+    {
+      "name": "blue-green-01-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 1,
+      "attempt": 1,
+      "directory": "blue-green-01-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-18-26-327439Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 490,
+        "v2": 410
+      },
+      "errors": {},
+      "p95_ms": 20.635,
+      "first_v2_after_update_s": 19.017,
+      "resource_samples": 90,
+      "complete_resource_samples": 73,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 68.48,
+      "cpu_max_millicores": 579.965,
+      "cpu_median_millicores": 200.472,
+      "max_metric_age_s": 26.472,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 71.88,
+          "memory_median_mib": 37.664,
+          "memory_max_mib": 37.723
+        },
+        "обновление": {
+          "samples": 18,
+          "cpu_median_millicores": 579.965,
+          "memory_median_mib": 68.48,
+          "memory_max_mib": 68.48
+        },
+        "после": {
+          "samples": 25,
+          "cpu_median_millicores": 200.472,
+          "memory_median_mib": 37.441,
+          "memory_max_mib": 68.48
+        }
+      }
+    },
+    {
+      "name": "recreate-02-attempt-01",
+      "strategy": "recreate",
+      "repeat": 2,
+      "attempt": 1,
+      "directory": "recreate-02-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-20-16-239964Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 719,
+      "failed": 181,
+      "skipped": 0,
+      "outage_estimate_s": 18.1,
+      "error_series": 1,
+      "versions": {
+        "v1": 305,
+        "v2": 414
+      },
+      "errors": {
+        "ConnectError": 32,
+        "timeout": 149
+      },
+      "p95_ms": 21.190900000000003,
+      "first_v2_after_update_s": 18.614,
+      "resource_samples": 90,
+      "complete_resource_samples": 73,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 38.188,
+      "cpu_max_millicores": 497.764,
+      "cpu_median_millicores": 198.154,
+      "max_metric_age_s": 27.387,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 198.154,
+          "memory_median_mib": 37.934,
+          "memory_max_mib": 37.934
+        },
+        "обновление": {
+          "samples": 3,
+          "cpu_median_millicores": 72.803,
+          "memory_median_mib": 37.633,
+          "memory_max_mib": 37.633
+        },
+        "после": {
+          "samples": 40,
+          "cpu_median_millicores": 334.96950000000004,
+          "memory_median_mib": 35.057,
+          "memory_max_mib": 38.188
+        }
+      }
+    },
+    {
+      "name": "blue-green-02-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 2,
+      "attempt": 1,
+      "directory": "blue-green-02-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-22-06-011071Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 481,
+        "v2": 419
+      },
+      "errors": {},
+      "p95_ms": 21.2838,
+      "first_v2_after_update_s": 18.121,
+      "resource_samples": 90,
+      "complete_resource_samples": 72,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 75.41,
+      "cpu_max_millicores": 581.541,
+      "cpu_median_millicores": 230.771,
+      "max_metric_age_s": 22.163,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 230.771,
+          "memory_median_mib": 38.469,
+          "memory_max_mib": 38.469
+        },
+        "обновление": {
+          "samples": 16,
+          "cpu_median_millicores": 581.541,
+          "memory_median_mib": 67.426,
+          "memory_max_mib": 75.41
+        },
+        "после": {
+          "samples": 26,
+          "cpu_median_millicores": 78.033,
+          "memory_median_mib": 37.703,
+          "memory_max_mib": 75.41
+        }
+      }
+    },
+    {
+      "name": "recreate-03-attempt-01",
+      "strategy": "recreate",
+      "repeat": 3,
+      "attempt": 1,
+      "directory": "recreate-03-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-23-56-142753Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 710,
+      "failed": 190,
+      "skipped": 0,
+      "outage_estimate_s": 19.0,
+      "error_series": 1,
+      "versions": {
+        "v1": 305,
+        "v2": 405
+      },
+      "errors": {
+        "ConnectError": 33,
+        "timeout": 157
+      },
+      "p95_ms": 20.610899999999997,
+      "first_v2_after_update_s": 19.517,
+      "resource_samples": 90,
+      "complete_resource_samples": 74,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 37.691,
+      "cpu_max_millicores": 501.853,
+      "cpu_median_millicores": 232.992,
+      "max_metric_age_s": 22.233,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 501.096,
+          "memory_median_mib": 35.566,
+          "memory_max_mib": 37.422
+        },
+        "обновление": {
+          "samples": 4,
+          "cpu_median_millicores": 36.5395,
+          "memory_median_mib": 18.5975,
+          "memory_max_mib": 37.195
+        },
+        "после": {
+          "samples": 40,
+          "cpu_median_millicores": 152.4255,
+          "memory_median_mib": 37.43,
+          "memory_max_mib": 37.691
+        }
+      }
+    },
+    {
+      "name": "blue-green-03-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 3,
+      "attempt": 1,
+      "directory": "blue-green-03-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-25-46-887143Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 480,
+        "v2": 420
+      },
+      "errors": {},
+      "p95_ms": 21.022899999999996,
+      "first_v2_after_update_s": 18.021,
+      "resource_samples": 90,
+      "complete_resource_samples": 73,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 75.113,
+      "cpu_max_millicores": 510.978,
+      "cpu_median_millicores": 75.822,
+      "max_metric_age_s": 28.035,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 68.965,
+          "memory_median_mib": 37.004,
+          "memory_max_mib": 37.25
+        },
+        "обновление": {
+          "samples": 17,
+          "cpu_median_millicores": 510.978,
+          "memory_median_mib": 75.113,
+          "memory_max_mib": 75.113
+        },
+        "после": {
+          "samples": 26,
+          "cpu_median_millicores": 75.822,
+          "memory_median_mib": 37.434,
+          "memory_max_mib": 74.121
+        }
+      }
+    },
+    {
+      "name": "recreate-04-attempt-01",
+      "strategy": "recreate",
+      "repeat": 4,
+      "attempt": 1,
+      "directory": "recreate-04-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-27-36-796206Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 717,
+      "failed": 183,
+      "skipped": 0,
+      "outage_estimate_s": 18.299,
+      "error_series": 1,
+      "versions": {
+        "v1": 304,
+        "v2": 413
+      },
+      "errors": {
+        "ConnectError": 28,
+        "timeout": 155
+      },
+      "p95_ms": 21.124999999999996,
+      "first_v2_after_update_s": 18.718,
+      "resource_samples": 90,
+      "complete_resource_samples": 74,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 38.574,
+      "cpu_max_millicores": 501.784,
+      "cpu_median_millicores": 214.204,
+      "max_metric_age_s": 25.926,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 71.146,
+          "memory_median_mib": 37.922,
+          "memory_max_mib": 38.574
+        },
+        "обновление": {
+          "samples": 3,
+          "cpu_median_millicores": 71.273,
+          "memory_median_mib": 38.301,
+          "memory_max_mib": 38.301
+        },
+        "после": {
+          "samples": 41,
+          "cpu_median_millicores": 214.204,
+          "memory_median_mib": 37.648,
+          "memory_max_mib": 37.656
+        }
+      }
+    },
+    {
+      "name": "blue-green-04-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 4,
+      "attempt": 1,
+      "directory": "blue-green-04-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-29-26-715313Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 490,
+        "v2": 410
+      },
+      "errors": {},
+      "p95_ms": 21.154749999999996,
+      "first_v2_after_update_s": 19.016,
+      "resource_samples": 90,
+      "complete_resource_samples": 73,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 74.594,
+      "cpu_max_millicores": 530.9,
+      "cpu_median_millicores": 78.28,
+      "max_metric_age_s": 22.949,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 443.043,
+          "memory_median_mib": 37.047,
+          "memory_max_mib": 38.109
+        },
+        "обновление": {
+          "samples": 18,
+          "cpu_median_millicores": 530.9,
+          "memory_median_mib": 74.34,
+          "memory_max_mib": 74.594
+        },
+        "после": {
+          "samples": 25,
+          "cpu_median_millicores": 74.569,
+          "memory_median_mib": 37.152,
+          "memory_max_mib": 74.594
+        }
+      }
+    },
+    {
+      "name": "recreate-05-attempt-01",
+      "strategy": "recreate",
+      "repeat": 5,
+      "attempt": 1,
+      "directory": "recreate-05-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-31-16-550143Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 718,
+      "failed": 182,
+      "skipped": 0,
+      "outage_estimate_s": 18.201,
+      "error_series": 1,
+      "versions": {
+        "v1": 305,
+        "v2": 413
+      },
+      "errors": {
+        "ConnectError": 27,
+        "timeout": 155
+      },
+      "p95_ms": 20.467,
+      "first_v2_after_update_s": 18.717,
+      "resource_samples": 90,
+      "complete_resource_samples": 74,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 38.152,
+      "cpu_max_millicores": 499.078,
+      "cpu_median_millicores": 93.361,
+      "max_metric_age_s": 21.711,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 93.361,
+          "memory_median_mib": 37.891,
+          "memory_max_mib": 38.152
+        },
+        "обновление": {
+          "samples": 3,
+          "cpu_median_millicores": 72.481,
+          "memory_median_mib": 38.152,
+          "memory_max_mib": 38.152
+        },
+        "после": {
+          "samples": 41,
+          "cpu_median_millicores": 90.89,
+          "memory_median_mib": 36.707,
+          "memory_max_mib": 37.672
+        }
+      }
+    },
+    {
+      "name": "blue-green-05-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 5,
+      "attempt": 1,
+      "directory": "blue-green-05-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-33-06-465682Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 490,
+        "v2": 410
+      },
+      "errors": {},
+      "p95_ms": 21.614099999999997,
+      "first_v2_after_update_s": 19.022,
+      "resource_samples": 90,
+      "complete_resource_samples": 73,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 74.609,
+      "cpu_max_millicores": 583.624,
+      "cpu_median_millicores": 307.538,
+      "max_metric_age_s": 22.645,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 498.894,
+          "memory_median_mib": 33.477,
+          "memory_max_mib": 37.695
+        },
+        "обновление": {
+          "samples": 18,
+          "cpu_median_millicores": 583.624,
+          "memory_median_mib": 68.301,
+          "memory_max_mib": 74.609
+        },
+        "после": {
+          "samples": 25,
+          "cpu_median_millicores": 76.235,
+          "memory_median_mib": 37.652,
+          "memory_max_mib": 74.609
+        }
+      }
+    }
+  ],
+  "manifest_volume": {
+    "Recreate": {
+      "objects": 3,
+      "lines": 56,
+      "bytes": 1120
+    },
+    "Blue-Green": {
+      "objects": 4,
+      "lines": 99,
+      "bytes": 2022
+    }
+  },
+  "complete": true
+}

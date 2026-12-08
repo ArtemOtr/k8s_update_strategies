@@ -1,0 +1,154 @@
+{
+  "trials": [
+    {
+      "name": "baseline-00-attempt-01",
+      "strategy": "baseline",
+      "repeat": 0,
+      "attempt": 1,
+      "directory": "baseline-00-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-15-38-815636Z.csv",
+      "planned": 450,
+      "sent": 450,
+      "ok": 450,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 450
+      },
+      "errors": {},
+      "p95_ms": 22.060200000000002,
+      "resource_samples": 45,
+      "complete_resource_samples": 45,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 53.48,
+      "cpu_max_millicores": 496.051,
+      "cpu_median_millicores": 147.005,
+      "max_metric_age_s": 25.925
+    },
+    {
+      "name": "recreate-01-attempt-01",
+      "strategy": "recreate",
+      "repeat": 1,
+      "attempt": 1,
+      "directory": "recreate-01-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-16-45-158821Z.csv",
+      "planned": 450,
+      "sent": 450,
+      "ok": 252,
+      "failed": 198,
+      "skipped": 0,
+      "outage_estimate_s": 19.8,
+      "error_series": 1,
+      "versions": {
+        "v1": 59,
+        "v2": 193
+      },
+      "errors": {
+        "ConnectError": 34,
+        "timeout": 164
+      },
+      "p95_ms": 22.20465,
+      "first_v2_after_update_s": 20.728,
+      "resource_samples": 45,
+      "complete_resource_samples": 29,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 39.609,
+      "cpu_max_millicores": 522.35,
+      "cpu_median_millicores": 499.783,
+      "max_metric_age_s": 19.273,
+      "resource_phases": {
+        "до": {
+          "samples": 5,
+          "cpu_median_millicores": 499.783,
+          "memory_median_mib": 32.406,
+          "memory_max_mib": 32.887
+        },
+        "обновление": {
+          "samples": 5,
+          "cpu_median_millicores": 499.614,
+          "memory_median_mib": 32.887,
+          "memory_max_mib": 39.117
+        },
+        "после": {
+          "samples": 19,
+          "cpu_median_millicores": 499.614,
+          "memory_median_mib": 39.117,
+          "memory_max_mib": 39.609
+        }
+      }
+    },
+    {
+      "name": "blue-green-01-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 1,
+      "attempt": 1,
+      "directory": "blue-green-01-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-17-50-912707Z.csv",
+      "planned": 450,
+      "sent": 450,
+      "ok": 450,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 219,
+        "v2": 231
+      },
+      "errors": {},
+      "p95_ms": 23.073749999999993,
+      "first_v2_after_update_s": 16.917,
+      "resource_samples": 45,
+      "complete_resource_samples": 35,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 66.477,
+      "cpu_max_millicores": 680.045,
+      "cpu_median_millicores": 499.591,
+      "max_metric_age_s": 20.021,
+      "resource_phases": {
+        "до": {
+          "samples": 5,
+          "cpu_median_millicores": 500.279,
+          "memory_median_mib": 38.152,
+          "memory_max_mib": 38.152
+        },
+        "обновление": {
+          "samples": 10,
+          "cpu_median_millicores": 680.045,
+          "memory_median_mib": 66.477,
+          "memory_max_mib": 66.477
+        },
+        "после": {
+          "samples": 20,
+          "cpu_median_millicores": 499.591,
+          "memory_median_mib": 28.496,
+          "memory_max_mib": 66.477
+        }
+      }
+    }
+  ],
+  "manifest_volume": {
+    "Recreate": {
+      "objects": 3,
+      "lines": 56,
+      "bytes": 1120
+    },
+    "Blue-Green": {
+      "objects": 4,
+      "lines": 99,
+      "bytes": 2022
+    }
+  },
+  "complete": true
+}

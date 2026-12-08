@@ -1,0 +1,18 @@
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Те же запросы уже сохранены как results/<серия>/<опыт>/requests.csv.
+/load/expirement-*.csv
+
+# Большие диагностические файлы и логи остаются локально.
+/results/**/commands.jsonl
+/results/**/*.log
+/results/**/kubernetes-events.json
+
+# Достаточно снимка исходников основной полной серии.
+/results/20261206T182153014256Z/sources/
+/results/20261206T182153014256Z/resumes/**/sources/
+/results/smoke-*/sources/

@@ -1,0 +1,693 @@
+{
+  "trials": [
+    {
+      "name": "baseline-00-attempt-01",
+      "strategy": "baseline",
+      "repeat": 0,
+      "attempt": 1,
+      "directory": "baseline-00-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-22-13-042817Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 900
+      },
+      "errors": {},
+      "p95_ms": 23.491049999999998,
+      "resource_samples": 90,
+      "complete_resource_samples": 90,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 52.723,
+      "cpu_max_millicores": 498.458,
+      "cpu_median_millicores": 83.947,
+      "max_metric_age_s": 27.158
+    },
+    {
+      "name": "recreate-01-attempt-01",
+      "strategy": "recreate",
+      "repeat": 1,
+      "attempt": 1,
+      "directory": "recreate-01-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-23-59-781616Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 722,
+      "failed": 178,
+      "skipped": 0,
+      "outage_estimate_s": 17.8,
+      "error_series": 1,
+      "versions": {
+        "v1": 311,
+        "v2": 411
+      },
+      "errors": {
+        "ConnectError": 25,
+        "timeout": 153
+      },
+      "p95_ms": 23.70479999999998,
+      "first_v2_after_update_s": 18.912,
+      "resource_samples": 90,
+      "complete_resource_samples": 75,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 52.719,
+      "cpu_max_millicores": 498.786,
+      "cpu_median_millicores": 498.108,
+      "max_metric_age_s": 21.94,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 498.786,
+          "memory_median_mib": 43.473,
+          "memory_max_mib": 43.473
+        },
+        "обновление": {
+          "samples": 4,
+          "cpu_median_millicores": 41.294,
+          "memory_median_mib": 19.9865,
+          "memory_max_mib": 39.973
+        },
+        "после": {
+          "samples": 41,
+          "cpu_median_millicores": 119.166,
+          "memory_median_mib": 51.582,
+          "memory_max_mib": 52.719
+        }
+      }
+    },
+    {
+      "name": "blue-green-01-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 1,
+      "attempt": 1,
+      "directory": "blue-green-01-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-25-49-885300Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 440,
+        "v2": 460
+      },
+      "errors": {},
+      "p95_ms": 23.458499999999994,
+      "first_v2_after_update_s": 14.015,
+      "resource_samples": 90,
+      "complete_resource_samples": 73,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 82.562,
+      "cpu_max_millicores": 500.001,
+      "cpu_median_millicores": 277.002,
+      "max_metric_age_s": 24.027,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 277.002,
+          "memory_median_mib": 53.383,
+          "memory_max_mib": 53.383
+        },
+        "обновление": {
+          "samples": 13,
+          "cpu_median_millicores": 362.533,
+          "memory_median_mib": 82.562,
+          "memory_max_mib": 82.562
+        },
+        "после": {
+          "samples": 30,
+          "cpu_median_millicores": 73.192,
+          "memory_median_mib": 44.809,
+          "memory_max_mib": 82.281
+        }
+      }
+    },
+    {
+      "name": "recreate-02-attempt-01",
+      "strategy": "recreate",
+      "repeat": 2,
+      "attempt": 1,
+      "directory": "recreate-02-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-27-38-586936Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 708,
+      "failed": 192,
+      "skipped": 0,
+      "outage_estimate_s": 19.2,
+      "error_series": 1,
+      "versions": {
+        "v1": 307,
+        "v2": 401
+      },
+      "errors": {
+        "ConnectError": 25,
+        "timeout": 167
+      },
+      "p95_ms": 23.2076,
+      "first_v2_after_update_s": 19.924,
+      "resource_samples": 90,
+      "complete_resource_samples": 73,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 48.25,
+      "cpu_max_millicores": 500.132,
+      "cpu_median_millicores": 235.664,
+      "max_metric_age_s": 25.668,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 235.664,
+          "memory_median_mib": 45.551,
+          "memory_max_mib": 45.551
+        },
+        "обновление": {
+          "samples": 3,
+          "cpu_median_millicores": 78.031,
+          "memory_median_mib": 47.172,
+          "memory_max_mib": 47.172
+        },
+        "после": {
+          "samples": 40,
+          "cpu_median_millicores": 307.7755,
+          "memory_median_mib": 43.2675,
+          "memory_max_mib": 48.25
+        }
+      }
+    },
+    {
+      "name": "blue-green-02-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 2,
+      "attempt": 1,
+      "directory": "blue-green-02-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-29-28-478431Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 493,
+        "v2": 407
+      },
+      "errors": {},
+      "p95_ms": 23.394349999999996,
+      "first_v2_after_update_s": 19.319,
+      "resource_samples": 90,
+      "complete_resource_samples": 72,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 78.605,
+      "cpu_max_millicores": 579.016,
+      "cpu_median_millicores": 227.05899999999997,
+      "max_metric_age_s": 23.626,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 500.73,
+          "memory_median_mib": 43.254,
+          "memory_max_mib": 44.559
+        },
+        "обновление": {
+          "samples": 17,
+          "cpu_median_millicores": 579.016,
+          "memory_median_mib": 78.605,
+          "memory_max_mib": 78.605
+        },
+        "после": {
+          "samples": 25,
+          "cpu_median_millicores": 187.855,
+          "memory_median_mib": 37.32,
+          "memory_max_mib": 74.574
+        }
+      }
+    },
+    {
+      "name": "recreate-03-attempt-01",
+      "strategy": "recreate",
+      "repeat": 3,
+      "attempt": 1,
+      "directory": "recreate-03-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-31-18-536739Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 792,
+      "failed": 108,
+      "skipped": 0,
+      "outage_estimate_s": 10.801,
+      "error_series": 1,
+      "versions": {
+        "v1": 309,
+        "v2": 483
+      },
+      "errors": {
+        "ConnectError": 24,
+        "timeout": 84
+      },
+      "p95_ms": 25.279299999999992,
+      "first_v2_after_update_s": 11.705,
+      "resource_samples": 90,
+      "complete_resource_samples": 73,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 52.355,
+      "cpu_max_millicores": 394.736,
+      "cpu_median_millicores": 74.06,
+      "max_metric_age_s": 18.735,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 81.208,
+          "memory_median_mib": 37.383,
+          "memory_max_mib": 52.355
+        },
+        "обновление": {
+          "samples": 3,
+          "cpu_median_millicores": 81.208,
+          "memory_median_mib": 37.383,
+          "memory_max_mib": 37.383
+        },
+        "после": {
+          "samples": 40,
+          "cpu_median_millicores": 73.969,
+          "memory_median_mib": 39.1545,
+          "memory_max_mib": 40.332
+        }
+      }
+    },
+    {
+      "name": "blue-green-03-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 3,
+      "attempt": 1,
+      "directory": "blue-green-03-attempt-01",
+      "valid": false,
+      "reason": "  + Exception Group Traceback (most recent call last):\n  |   File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 294, in trial\n  |     async with asyncio.TaskGroup() as group:\n  |                ~~~~~~~~~~~~~~~~~^^\n  |   File \"/usr/lib/python3.14/asyncio/taskgroups.py\", line 72, in __aexit__\n  |     return await self._aexit(et, exc)\n  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  |   File \"/usr/lib/python3.14/asyncio/taskgroups.py\", line 174, in _aexit\n  |     raise BaseExceptionGroup(\n  |     ...<2 lines>...\n  |     ) from None\n  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)\n  +-+---------------- 1 ----------------\n    | Traceback (most recent call last):\n    |   File \"/usr/lib/python3.14/asyncio/tasks.py\", line 488, in wait_for\n    |     return await fut\n    |            ^^^^^^^^^\n    |   File \"/usr/lib/python3.14/asyncio/subprocess.py\", line 201, in communicate\n    |     stdin, stdout, stderr = await tasks.gather(stdin, stdout, stderr)\n    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    |   File \"/usr/lib/python3.14/asyncio/subprocess.py\", line 181, in _read_stream\n    |     output = await stream.read()\n    |              ^^^^^^^^^^^^^^^^^^^\n    |   File \"/usr/lib/python3.14/asyncio/streams.py\", line 723, in read\n    |     block = await self.read(self._limit)\n    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    |   File \"/usr/lib/python3.14/asyncio/streams.py\", line 730, in read\n    |     await self._wait_for_data('read')\n    |   File \"/usr/lib/python3.14/asyncio/streams.py\", line 539, in _wait_for_data\n    |     await self._waiter\n    | asyncio.exceptions.CancelledError\n    | \n    | The above exception was the direct cause of the following exception:\n    | \n    | Traceback (most recent call last):\n    |   File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 275, in update\n    |     await self.save_logs(folder, old_name, \"v1-before-update\")\n    |   File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 225, in save_logs\n    |     text = await self.k(\n    |            ^^^^^^^^^^^^^\n    |     ...<2 lines>...\n    |     )\n    |     ^\n    |   File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 77, in k\n    |     return await self.execute(\"kubectl\", \"--context\", self.context, *args, **kwargs)\n    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    |   File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 58, in execute\n    |     stdout, stderr = await asyncio.wait_for(\n    |                      ^^^^^^^^^^^^^^^^^^^^^^^\n    |         process.communicate(data.encode() if data is not None else None), timeout\n    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    |     )\n    |     ^\n    |   File \"/usr/lib/python3.14/asyncio/tasks.py\", line 487, in wait_for\n    |     async with timeouts.timeout(timeout):\n    |                ~~~~~~~~~~~~~~~~^^^^^^^^^\n    |   File \"/usr/lib/python3.14/asyncio/timeouts.py\", line 114, in __aexit__\n    |     raise TimeoutError from exc_val\n    | TimeoutError\n    +------------------------------------\n",
+      "planned": 900,
+      "sent": 293,
+      "ok": 291,
+      "failed": 2,
+      "skipped": 607,
+      "outage_estimate_s": 5.518,
+      "error_series": 2,
+      "versions": {
+        "v1": 291
+      },
+      "errors": {
+        "timeout": 2
+      },
+      "p95_ms": 45.2435,
+      "resource_samples": 31,
+      "complete_resource_samples": 26,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 41.641,
+      "cpu_max_millicores": 68.895,
+      "cpu_median_millicores": 8.777,
+      "max_metric_age_s": 20.718
+    },
+    {
+      "name": "baseline-01-attempt-01",
+      "strategy": "baseline",
+      "repeat": 1,
+      "attempt": 1,
+      "directory": "baseline-01-attempt-01",
+      "valid": false,
+      "reason": "пропусков генератора: 246; контрольный прогон не полностью успешен на v1",
+      "load_csv": "load/expirement-2026-12-06_18-42-14-948835Z.csv",
+      "planned": 900,
+      "sent": 654,
+      "ok": 646,
+      "failed": 8,
+      "skipped": 246,
+      "outage_estimate_s": 22.262999999999998,
+      "error_series": 3,
+      "versions": {
+        "v1": 646
+      },
+      "errors": {
+        "timeout": 8
+      },
+      "p95_ms": 106.56174999999999,
+      "resource_samples": 50,
+      "complete_resource_samples": 21,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 37.922,
+      "cpu_max_millicores": 256.164,
+      "cpu_median_millicores": 26.457,
+      "max_metric_age_s": 22.582
+    },
+    {
+      "name": "baseline-01-attempt-02",
+      "strategy": "baseline",
+      "repeat": 1,
+      "attempt": 2,
+      "directory": "baseline-01-attempt-02",
+      "valid": false,
+      "reason": "Ошибка подготовки стенда:\nTraceback (most recent call last):\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 299, in trial\n    await self.setup(strategy, client)\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 261, in setup\n    await self.remove_deployments(\"coursework-app\", \"coursework-blue\", \"coursework-green\")\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 119, in remove_deployments\n    await self.k(\n    ...<2 lines>...\n    )\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 104, in k\n    return await self.execute(\n           ^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n    )\n    ^\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 99, in execute\n    raise RuntimeError(f\"{' '.join(map(str, args))}\\n{stderr[-3000:]}\\n{stdout[-1000:]}\")\nRuntimeError: kubectl --context minikube --request-timeout=100s -n coursework delete deployment coursework-app coursework-blue coursework-green --ignore-not-found=true --wait=true --timeout=90s\nThe connection to the server 192.168.49.2:8443 was refused - did you specify the right host or port?\nThe connection to the server 192.168.49.2:8443 was refused - did you specify the right host or port?\nThe connection to the server 192.168.49.2:8443 was refused - did you specify the right host or port?\n\n\n"
+    },
+    {
+      "name": "baseline-01-attempt-03",
+      "strategy": "baseline",
+      "repeat": 1,
+      "attempt": 3,
+      "directory": "baseline-01-attempt-03",
+      "valid": false,
+      "reason": "Ошибка подготовки стенда:\nTraceback (most recent call last):\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 299, in trial\n    await self.setup(strategy, client)\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 261, in setup\n    await self.remove_deployments(\"coursework-app\", \"coursework-blue\", \"coursework-green\")\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 119, in remove_deployments\n    await self.k(\n    ...<2 lines>...\n    )\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 104, in k\n    return await self.execute(\n           ^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n    )\n    ^\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 99, in execute\n    raise RuntimeError(f\"{' '.join(map(str, args))}\\n{stderr[-3000:]}\\n{stdout[-1000:]}\")\nRuntimeError: kubectl --context minikube --request-timeout=100s -n coursework delete deployment coursework-app coursework-blue coursework-green --ignore-not-found=true --wait=true --timeout=90s\nThe connection to the server 192.168.49.2:8443 was refused - did you specify the right host or port?\nThe connection to the server 192.168.49.2:8443 was refused - did you specify the right host or port?\nThe connection to the server 192.168.49.2:8443 was refused - did you specify the right host or port?\n\n\n"
+    },
+    {
+      "name": "baseline-02-attempt-01",
+      "strategy": "baseline",
+      "repeat": 2,
+      "attempt": 1,
+      "directory": "baseline-02-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_19-57-06-212105Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 900
+      },
+      "errors": {},
+      "p95_ms": 21.4164,
+      "resource_samples": 90,
+      "complete_resource_samples": 90,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 38.23,
+      "cpu_max_millicores": 459.505,
+      "cpu_median_millicores": 72.932,
+      "max_metric_age_s": 23.349
+    },
+    {
+      "name": "blue-green-03-attempt-02",
+      "strategy": "blue-green",
+      "repeat": 3,
+      "attempt": 2,
+      "directory": "blue-green-03-attempt-02",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_19-58-56-909709Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 480,
+        "v2": 420
+      },
+      "errors": {},
+      "p95_ms": 21.629649999999998,
+      "first_v2_after_update_s": 18.013,
+      "resource_samples": 90,
+      "complete_resource_samples": 73,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 74.305,
+      "cpu_max_millicores": 573.3,
+      "cpu_median_millicores": 236.826,
+      "max_metric_age_s": 25.05,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 236.826,
+          "memory_median_mib": 37.93,
+          "memory_max_mib": 37.93
+        },
+        "обновление": {
+          "samples": 17,
+          "cpu_median_millicores": 573.3,
+          "memory_median_mib": 70.613,
+          "memory_max_mib": 74.305
+        },
+        "после": {
+          "samples": 26,
+          "cpu_median_millicores": 175.544,
+          "memory_median_mib": 37.367,
+          "memory_max_mib": 74.305
+        }
+      }
+    },
+    {
+      "name": "recreate-04-attempt-01",
+      "strategy": "recreate",
+      "repeat": 4,
+      "attempt": 1,
+      "directory": "recreate-04-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-00-48-052281Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 710,
+      "failed": 190,
+      "skipped": 0,
+      "outage_estimate_s": 19.0,
+      "error_series": 1,
+      "versions": {
+        "v1": 305,
+        "v2": 405
+      },
+      "errors": {
+        "ConnectError": 34,
+        "timeout": 156
+      },
+      "p95_ms": 21.793999999999993,
+      "first_v2_after_update_s": 19.512,
+      "resource_samples": 90,
+      "complete_resource_samples": 75,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 38.188,
+      "cpu_max_millicores": 500.152,
+      "cpu_median_millicores": 198.023,
+      "max_metric_age_s": 21.199,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 500.152,
+          "memory_median_mib": 34.059,
+          "memory_max_mib": 37.477
+        },
+        "обновление": {
+          "samples": 5,
+          "cpu_median_millicores": 72.979,
+          "memory_median_mib": 34.266,
+          "memory_max_mib": 37.477
+        },
+        "после": {
+          "samples": 40,
+          "cpu_median_millicores": 198.023,
+          "memory_median_mib": 37.805,
+          "memory_max_mib": 38.188
+        }
+      }
+    },
+    {
+      "name": "blue-green-04-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 4,
+      "attempt": 1,
+      "directory": "blue-green-04-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-02-39-741823Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 490,
+        "v2": 410
+      },
+      "errors": {},
+      "p95_ms": 21.30375,
+      "first_v2_after_update_s": 19.014,
+      "resource_samples": 90,
+      "complete_resource_samples": 76,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 69.863,
+      "cpu_max_millicores": 572.401,
+      "cpu_median_millicores": 194.496,
+      "max_metric_age_s": 24.905,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 320.22,
+          "memory_median_mib": 37.188,
+          "memory_max_mib": 37.426
+        },
+        "обновление": {
+          "samples": 21,
+          "cpu_median_millicores": 572.401,
+          "memory_median_mib": 69.863,
+          "memory_max_mib": 69.863
+        },
+        "после": {
+          "samples": 25,
+          "cpu_median_millicores": 194.496,
+          "memory_median_mib": 37.621,
+          "memory_max_mib": 69.863
+        }
+      }
+    },
+    {
+      "name": "recreate-05-attempt-01",
+      "strategy": "recreate",
+      "repeat": 5,
+      "attempt": 1,
+      "directory": "recreate-05-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-04-30-910717Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 700,
+      "failed": 200,
+      "skipped": 0,
+      "outage_estimate_s": 20.0,
+      "error_series": 1,
+      "versions": {
+        "v1": 305,
+        "v2": 395
+      },
+      "errors": {
+        "ConnectError": 34,
+        "timeout": 166
+      },
+      "p95_ms": 20.996799999999997,
+      "first_v2_after_update_s": 20.518,
+      "resource_samples": 90,
+      "complete_resource_samples": 78,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 37.688,
+      "cpu_max_millicores": 500.389,
+      "cpu_median_millicores": 489.312,
+      "max_metric_age_s": 28.013,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 497.644,
+          "memory_median_mib": 35.73,
+          "memory_max_mib": 37.652
+        },
+        "обновление": {
+          "samples": 9,
+          "cpu_median_millicores": 500.389,
+          "memory_median_mib": 31.848,
+          "memory_max_mib": 37.652
+        },
+        "после": {
+          "samples": 39,
+          "cpu_median_millicores": 256.252,
+          "memory_median_mib": 37.422,
+          "memory_max_mib": 37.688
+        }
+      }
+    },
+    {
+      "name": "blue-green-05-attempt-01",
+      "strategy": "blue-green",
+      "repeat": 5,
+      "attempt": 1,
+      "directory": "blue-green-05-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_20-06-21-619630Z.csv",
+      "planned": 900,
+      "sent": 900,
+      "ok": 900,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 500,
+        "v2": 400
+      },
+      "errors": {},
+      "p95_ms": 20.843199999999996,
+      "first_v2_after_update_s": 20.02,
+      "resource_samples": 90,
+      "complete_resource_samples": 78,
+      "max_running_pods": 2,
+      "max_measured_pods": 2,
+      "memory_max_mib": 75.617,
+      "cpu_max_millicores": 576.557,
+      "cpu_median_millicores": 247.686,
+      "max_metric_age_s": 26.749,
+      "resource_phases": {
+        "до": {
+          "samples": 30,
+          "cpu_median_millicores": 187.635,
+          "memory_median_mib": 37.918,
+          "memory_max_mib": 37.918
+        },
+        "обновление": {
+          "samples": 24,
+          "cpu_median_millicores": 573.834,
+          "memory_median_mib": 66.6365,
+          "memory_max_mib": 75.617
+        },
+        "после": {
+          "samples": 24,
+          "cpu_median_millicores": 247.686,
+          "memory_median_mib": 37.969,
+          "memory_max_mib": 75.617
+        }
+      }
+    }
+  ],
+  "manifest_volume": {
+    "Recreate": {
+      "objects": 3,
+      "lines": 56,
+      "bytes": 1120
+    },
+    "Blue-Green": {
+      "objects": 4,
+      "lines": 99,
+      "bytes": 2022
+    }
+  },
+  "complete": true
+}

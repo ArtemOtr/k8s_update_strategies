@@ -1,0 +1,7 @@
+timestamp,elapsed_seconds,event,detail
+2026-12-06T20:16:36.655+00:00,9.7e-05,load_started,
+2026-12-06T20:17:06.656+00:00,30.001117,update_requested,recreate
+2026-12-06T20:17:07.000+00:00,30.344556,v2_image_applied,
+2026-12-06T20:17:26.073+00:00,49.417398,v2_ready,
+2026-12-06T20:17:26.073+00:00,49.417585,update_complete,
+2026-12-06T20:18:06.616+00:00,89.960696,load_finished,

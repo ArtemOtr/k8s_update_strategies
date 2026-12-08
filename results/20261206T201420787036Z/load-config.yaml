@@ -1,0 +1,5 @@
+duration_seconds: 90
+max_in_flight: 50
+requests_per_second: 10
+timeout_seconds: 1.0
+url: http://192.168.49.2:30080/health

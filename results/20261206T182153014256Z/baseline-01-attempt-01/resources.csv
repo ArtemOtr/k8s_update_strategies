@@ -1,0 +1,73 @@
+sample_at,elapsed_seconds,running_pods,ready_pods,measured_pods,complete,cpu_millicores,memory_mib,max_metric_age_seconds,pods_json,error
+2026-12-06T18:42:14.980+00:00,0.001,1,1,1,True,256.164,36.82,2.366,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 256.164378, ""memory_mib"": 36.8203125, ""metric_timestamp"": ""2026-12-06T18:42:13Z"", ""metric_window"": ""9.904s"", ""metric_age_seconds"": 2.366275}]",
+2026-12-06T18:42:15.983+00:00,1.003,1,1,1,True,256.164,36.82,4.307,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 256.164378, ""memory_mib"": 36.8203125, ""metric_timestamp"": ""2026-12-06T18:42:13Z"", ""metric_window"": ""9.904s"", ""metric_age_seconds"": 4.30682}]",
+2026-12-06T18:42:17.327+00:00,2.348,1,1,1,True,256.164,36.82,5.442,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 256.164378, ""memory_mib"": 36.8203125, ""metric_timestamp"": ""2026-12-06T18:42:13Z"", ""metric_window"": ""9.904s"", ""metric_age_seconds"": 5.442237}]",
+2026-12-06T18:42:18.485+00:00,3.505,1,1,1,True,256.164,36.82,7.149,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 256.164378, ""memory_mib"": 36.8203125, ""metric_timestamp"": ""2026-12-06T18:42:13Z"", ""metric_window"": ""9.904s"", ""metric_age_seconds"": 7.149167}]",
+2026-12-06T18:42:20.157+00:00,5.177,1,1,1,True,256.164,36.82,7.714,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 256.164378, ""memory_mib"": 36.8203125, ""metric_timestamp"": ""2026-12-06T18:42:13Z"", ""metric_window"": ""9.904s"", ""metric_age_seconds"": 7.714187}]",
+2026-12-06T18:42:21.159+00:00,6.18,1,1,1,True,256.164,36.82,8.691,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 256.164378, ""memory_mib"": 36.8203125, ""metric_timestamp"": ""2026-12-06T18:42:13Z"", ""metric_window"": ""9.904s"", ""metric_age_seconds"": 8.690978}]",
+2026-12-06T18:42:22.161+00:00,7.182,1,1,1,True,256.164,36.82,9.629,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 256.164378, ""memory_mib"": 36.8203125, ""metric_timestamp"": ""2026-12-06T18:42:13Z"", ""metric_window"": ""9.904s"", ""metric_age_seconds"": 9.628778}]",
+2026-12-06T18:42:23.166+00:00,8.185,1,1,1,True,256.164,36.82,10.722,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 256.164378, ""memory_mib"": 36.8203125, ""metric_timestamp"": ""2026-12-06T18:42:13Z"", ""metric_window"": ""9.904s"", ""metric_age_seconds"": 10.72156}]",
+2026-12-06T18:42:24.167+00:00,9.187,1,1,1,True,26.457,37.922,9.555,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 9.554744}]",
+2026-12-06T18:42:25.170+00:00,10.19,1,1,1,True,26.457,37.922,10.713,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 10.713194}]",
+2026-12-06T18:42:26.171+00:00,11.191,1,1,1,True,26.457,37.922,11.738,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 11.737607}]",
+2026-12-06T18:42:27.173+00:00,12.193,1,1,1,True,26.457,37.922,12.55,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 12.54978}]",
+2026-12-06T18:42:28.179+00:00,13.197,1,1,1,True,26.457,37.922,13.814,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 13.814466}]",
+2026-12-06T18:42:29.180+00:00,14.199,1,1,1,True,26.457,37.922,14.552,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 14.551857}]",
+2026-12-06T18:42:30.181+00:00,15.201,1,1,1,True,26.457,37.922,15.564,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 15.564335}]",
+2026-12-06T18:42:31.183+00:00,16.203,1,1,1,True,26.457,37.922,16.734,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 16.734131}]",
+2026-12-06T18:42:32.186+00:00,17.205,1,1,1,True,26.457,37.922,17.692,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 17.692143}]",
+2026-12-06T18:42:33.188+00:00,18.208,1,1,1,True,26.457,37.922,18.559,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 18.559087}]",
+2026-12-06T18:42:34.190+00:00,19.21,1,1,1,True,26.457,37.922,19.423,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 19.423283}]",
+2026-12-06T18:42:35.193+00:00,20.213,1,1,1,True,26.457,37.922,20.931,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 20.930951}]",
+2026-12-06T18:42:36.196+00:00,21.215,1,1,1,True,26.457,37.922,22.582,"[{""pod"": ""coursework-app-5fc7989cf9-dsdsn"", ""cpu_millicores"": 26.457122000000002, ""memory_mib"": 37.921875, ""metric_timestamp"": ""2026-12-06T18:42:15Z"", ""metric_window"": ""1.411s"", ""metric_age_seconds"": 22.582312}]",
+2026-12-06T18:42:37.639+00:00,22.66,,,,,,,,,ReadTimeout: 
+2026-12-06T18:42:42.740+00:00,27.76,,,,,,,,,ReadTimeout: 
+2026-12-06T18:42:47.819+00:00,32.839,,,,,,,,,ReadTimeout: 
+2026-12-06T18:42:52.886+00:00,37.906,,,,,,,,,ReadTimeout: 
+2026-12-06T18:43:00.352+00:00,45.366,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:03.869+00:00,48.889,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:05.254+00:00,50.271,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:06.257+00:00,51.276,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:07.260+00:00,52.28,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:08.265+00:00,53.283,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:09.278+00:00,54.297,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:10.281+00:00,55.3,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:11.282+00:00,56.302,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:12.285+00:00,57.305,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:13.288+00:00,58.308,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:14.291+00:00,59.311,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:15.292+00:00,60.312,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:16.294+00:00,61.314,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:17.295+00:00,62.315,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:18.296+00:00,63.316,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:19.298+00:00,64.318,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:20.300+00:00,65.319,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:21.301+00:00,66.321,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:22.303+00:00,67.323,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:23.304+00:00,68.324,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:24.307+00:00,69.327,,,,,,,,,"HTTPStatusError: Server error '503 Service Unavailable' for url 'http://127.0.0.1:40871/apis/metrics.k8s.io/v1beta1/namespaces/coursework/pods?labelSelector=app%3Dcoursework-app'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-06T18:43:27.639+00:00,72.658,,,,,,,,,ReadTimeout: 
+2026-12-06T18:43:34.487+00:00,79.498,,,,,,,,,ReadTimeout: 
+2026-12-06T18:43:49.052+00:00,94.052,,,,,,,,,ReadTimeout: 

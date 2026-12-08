@@ -1,0 +1,4 @@
+{
+  "checked_at": "2026-12-06T19:46:56Z",
+  "result": "Minikube запущен, Deployment coursework-app готов (1/1); spec Deployment и селектор Service совпадают с исходными JSON; временных Deployment нет; GET http://192.168.49.2:30080/health вернул HTTP 200 и JSON с версией v1"
+}

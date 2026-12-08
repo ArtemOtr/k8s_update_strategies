@@ -1,0 +1,6 @@
+# Если IP ноды изменится, посмотри новый командой: minikube ip
+url: "http://192.168.49.2:30080/health"
+requests_per_second: 10
+duration_seconds: 90
+timeout_seconds: 1.0
+max_in_flight: 50

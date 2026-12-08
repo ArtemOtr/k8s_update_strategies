@@ -1,0 +1,16 @@
+{
+  "trials": [],
+  "manifest_volume": {
+    "Recreate": {
+      "objects": 3,
+      "lines": 56,
+      "bytes": 1120
+    },
+    "Blue-Green": {
+      "objects": 4,
+      "lines": 99,
+      "bytes": 2022
+    }
+  },
+  "complete": false
+}

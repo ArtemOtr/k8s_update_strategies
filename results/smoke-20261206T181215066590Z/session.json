@@ -1,0 +1,415 @@
+{
+  "started_at": "2026-12-06T18:12:15.067+00:00",
+  "status": "failed",
+  "mode": "smoke",
+  "config": {
+    "context": "minikube",
+    "namespace": "coursework",
+    "profile": "minikube",
+    "repeats": 1,
+    "update_after_seconds": 5,
+    "old_version_grace_seconds": 2,
+    "resource_sample_seconds": 1,
+    "max_attempts": 1
+  },
+  "load_config": {
+    "url": "http://192.168.49.2:30080/health",
+    "requests_per_second": 10,
+    "duration_seconds": 45,
+    "timeout_seconds": 1.0,
+    "max_in_flight": 50
+  },
+  "trials": [],
+  "environment": {
+    "host": "katanagf6612ue, Linux-7.0.0-44-generic-x86_64-with-glibc2.43, CPU logical=16",
+    "kubernetes": "v1.37.0",
+    "runtime": "containerd://2.3.4",
+    "minikube": "v1.39.0",
+    "available_memory_gib": 1.13,
+    "swap_free_mib": 0.04,
+    "node": {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2026-12-05T17:00:34Z",
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/os": "linux",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "minikube",
+          "kubernetes.io/os": "linux",
+          "minikube.k8s.io/commit": "7a9f6a841470a207de8cf4bafcccee0969d8ba10",
+          "minikube.k8s.io/name": "minikube",
+          "minikube.k8s.io/primary": "true",
+          "minikube.k8s.io/updated_at": "2026_12_05T20_00_41_0700",
+          "minikube.k8s.io/version": "v1.39.0",
+          "node-role.kubernetes.io/control-plane": "",
+          "node.kubernetes.io/exclude-from-external-load-balancers": ""
+        },
+        "name": "minikube",
+        "resourceVersion": "10642",
+        "uid": "ba35e38d-cd14-4a8b-a392-20ae9eb9c485"
+      },
+      "spec": {
+        "podCIDR": "10.244.0.0/24",
+        "podCIDRs": [
+          "10.244.0.0/24"
+        ]
+      },
+      "status": {
+        "addresses": [
+          {
+            "address": "192.168.49.2",
+            "type": "InternalIP"
+          },
+          {
+            "address": "minikube",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "16",
+          "ephemeral-storage": "501372915712",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "16065700Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "16",
+          "ephemeral-storage": "501372915712",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "16065700Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2026-12-06T18:12:07Z",
+            "lastTransitionTime": "2026-12-05T17:00:31Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-06T18:12:07Z",
+            "lastTransitionTime": "2026-12-05T17:00:31Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-06T18:12:07Z",
+            "lastTransitionTime": "2026-12-05T17:00:31Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-06T18:12:07Z",
+            "lastTransitionTime": "2026-12-05T17:01:08Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "declaredFeatures": [
+          "ExtendWebSocketsToKubelet",
+          "InPlacePodLevelResourcesVerticalScaling",
+          "InPlacePodVerticalScalingInitContainers",
+          "RestartAllContainersOnContainerExits"
+        ],
+        "features": {
+          "supplementalGroupsPolicy": true
+        },
+        "images": [
+          {
+            "names": [
+              "docker.io/library/coursework-app:v2"
+            ],
+            "sizeBytes": 70690560
+          },
+          {
+            "names": [
+              "docker.io/library/coursework-app:v1"
+            ],
+            "sizeBytes": 70690553
+          },
+          {
+            "names": null,
+            "sizeBytes": 70686338
+          },
+          {
+            "names": null,
+            "sizeBytes": 70686334
+          },
+          {
+            "names": null,
+            "sizeBytes": 70686329
+          },
+          {
+            "names": null,
+            "sizeBytes": 70686325
+          },
+          {
+            "names": [
+              "docker.io/kindest/kindnetd@sha256:526969f0a1a7a788a7a96f53a4ad3b51607bde7bb2841edf52a02916e8d52650",
+              "docker.io/kindest/kindnetd:v20260820-69b56db7"
+            ],
+            "sizeBytes": 39744255
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-apiserver:v1.37.0"
+            ],
+            "sizeBytes": 31169812
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-proxy:v1.37.0"
+            ],
+            "sizeBytes": 30198880
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-controller-manager:v1.37.0"
+            ],
+            "sizeBytes": 27288936
+          },
+          {
+            "names": [
+              "registry.k8s.io/coredns/coredns:v1.14.6"
+            ],
+            "sizeBytes": 23755072
+          },
+          {
+            "names": [
+              "registry.k8s.io/metrics-server/metrics-server@sha256:d9862115e7c7881280d3d75ca26bda8ffc0fc213315979575bf23ce9826205c0"
+            ],
+            "sizeBytes": 23258428
+          },
+          {
+            "names": [
+              "registry.k8s.io/etcd:3.7.0-0"
+            ],
+            "sizeBytes": 22340169
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-scheduler:v1.37.0"
+            ],
+            "sizeBytes": 20843185
+          },
+          {
+            "names": [
+              "gcr.io/k8s-minikube/storage-provisioner:v5"
+            ],
+            "sizeBytes": 9057171
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause:3.10.2"
+            ],
+            "sizeBytes": 317968
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "8e42734d-7c4c-4dee-8819-00536bc64086",
+          "containerRuntimeVersion": "containerd://2.3.4",
+          "kernelVersion": "7.0.0-44-generic",
+          "kubeProxyVersion": "",
+          "kubeletVersion": "v1.37.0",
+          "machineID": "b7566eefbea02b7ce85821e86a97158b",
+          "operatingSystem": "linux",
+          "osImage": "Debian GNU/Linux 12 (bookworm)",
+          "runningInUserNamespace": false,
+          "swap": {
+            "capacity": 536866816
+          },
+          "systemUUID": "b9bc2383-5985-4c2f-b62d-eb5aec3a1436"
+        },
+        "runtimeHandlers": [
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": ""
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "runc"
+          }
+        ]
+      }
+    },
+    "images": [
+      {
+        "Architecture": "amd64",
+        "Config": {
+          "Cmd": [
+            "uvicorn",
+            "main:create_app",
+            "--factory",
+            "--host",
+            "0.0.0.0",
+            "--port",
+            "8000"
+          ],
+          "Env": [
+            "PATH=/app/.venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+            "LANG=C.UTF-8",
+            "PYTHON_VERSION=3.14.10",
+            "PYTHON_SHA256=de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+            "PYTHONDONTWRITEBYTECODE=1",
+            "PYTHONUNBUFFERED=1",
+            "UV_PYTHON_DOWNLOADS=never"
+          ],
+          "ExposedPorts": {
+            "8000/tcp": {}
+          },
+          "User": "10001:10001",
+          "WorkingDir": "/app"
+        },
+        "Created": "2026-12-06T21:05:03.965636765+03:00",
+        "Descriptor": {
+          "digest": "sha256:40808e9c2086d32fbdf954b2179a894d124179ad2ad21222683c9decca482e04",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 2282
+        },
+        "Id": "sha256:40808e9c2086d32fbdf954b2179a894d124179ad2ad21222683c9decca482e04",
+        "Metadata": {
+          "LastTagTime": "2026-12-06T18:05:04.202214404Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:25757df07a40a45fe90b53f84ef8f043d4a9cb87f2bd0b000162eade580e27d9",
+        "RepoDigests": [
+          "coursework-app@sha256:40808e9c2086d32fbdf954b2179a894d124179ad2ad21222683c9decca482e04"
+        ],
+        "RepoTags": [
+          "coursework-app:v1"
+        ],
+        "RootFS": {
+          "Layers": [
+            "sha256:606229031e76a82c486df00d2565c45a89bb848a4df0fb315d9c4c47b3682530",
+            "sha256:8647ee9f4546adefeec5b36d30ae15e22f0a18ca248bdb20352435f6a9ab6875",
+            "sha256:c269d92a8f16e20170005096ce7b825f565724f683128292121d7f56062fa713",
+            "sha256:3b1d3641b33803231dfb76c67f2a3a500d6d5b2e25f4c72bf232e5f8504f834c",
+            "sha256:83430c5a0317798e973d616b9b79042fd5835df319547fd8c51cf8a8c2a0ce8e",
+            "sha256:00411d460afd174292ee28b6314a8f56f891f65aa40e03351815f9e29edfedfb",
+            "sha256:997ad5368753548cbf6d6443f8d2527da84cf12972e76a09351f4678a42f63f8",
+            "sha256:82ff4c6dabdeb6a7f766200218eac13f227d605c45e5260136f3c30177bbde42",
+            "sha256:f7569357eeaad76c3bdd6c43a6c38917e27a12ec23ac8ea3f885096d1aad82de"
+          ],
+          "Type": "layers"
+        },
+        "Size": 70691106
+      },
+      {
+        "Architecture": "amd64",
+        "Config": {
+          "Cmd": [
+            "uvicorn",
+            "main:create_app",
+            "--factory",
+            "--host",
+            "0.0.0.0",
+            "--port",
+            "8000"
+          ],
+          "Env": [
+            "PATH=/app/.venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+            "LANG=C.UTF-8",
+            "PYTHON_VERSION=3.14.10",
+            "PYTHON_SHA256=de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+            "PYTHONDONTWRITEBYTECODE=1",
+            "PYTHONUNBUFFERED=1",
+            "UV_PYTHON_DOWNLOADS=never"
+          ],
+          "ExposedPorts": {
+            "8000/tcp": {}
+          },
+          "User": "10001:10001",
+          "WorkingDir": "/app"
+        },
+        "Created": "2026-12-06T21:05:03.980907611+03:00",
+        "Descriptor": {
+          "digest": "sha256:c07743e0e6043267d9efe971401784e3269ba8e6cf725225eec4cb3420a4929d",
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "size": 2282
+        },
+        "Id": "sha256:c07743e0e6043267d9efe971401784e3269ba8e6cf725225eec4cb3420a4929d",
+        "Metadata": {
+          "LastTagTime": "2026-12-06T18:05:04.216412536Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:6785a1e968e9fa8c0b171bfc460929a018252238ef216c319f48f3f540028731",
+        "RepoDigests": [
+          "coursework-app@sha256:c07743e0e6043267d9efe971401784e3269ba8e6cf725225eec4cb3420a4929d"
+        ],
+        "RepoTags": [
+          "coursework-app:v2"
+        ],
+        "RootFS": {
+          "Layers": [
+            "sha256:606229031e76a82c486df00d2565c45a89bb848a4df0fb315d9c4c47b3682530",
+            "sha256:8647ee9f4546adefeec5b36d30ae15e22f0a18ca248bdb20352435f6a9ab6875",
+            "sha256:c269d92a8f16e20170005096ce7b825f565724f683128292121d7f56062fa713",
+            "sha256:3b1d3641b33803231dfb76c67f2a3a500d6d5b2e25f4c72bf232e5f8504f834c",
+            "sha256:83430c5a0317798e973d616b9b79042fd5835df319547fd8c51cf8a8c2a0ce8e",
+            "sha256:00411d460afd174292ee28b6314a8f56f891f65aa40e03351815f9e29edfedfb",
+            "sha256:997ad5368753548cbf6d6443f8d2527da84cf12972e76a09351f4678a42f63f8",
+            "sha256:82ff4c6dabdeb6a7f766200218eac13f227d605c45e5260136f3c30177bbde42",
+            "sha256:06571c174b6293cd97bb9fa0445a2c150732bebcc5dd561840cd506f93e751ee"
+          ],
+          "Type": "layers"
+        },
+        "Size": 70691113
+      }
+    ]
+  },
+  "sha256": {
+    "test-app-v1/__main__.py": "d59f74ad49c4ef7ad3f1115065a3256d490bb612d991e72a5f23c0eeb15e22cf",
+    "test-app-v1/routers.py": "5eda1863f618bce64f13b3385a2a160a8d0d5992395fa7bb25d6e090ec2fa08d",
+    "test-app-v1/main.py": "b6ccc7ed3be4c65e047efbac679d27102f010c8446fe03ede22c29563bd0f3c4",
+    "test-app-v2/__main__.py": "59605a42bfac7e037a390e09962e4383a55ddafeb8342ca7c46d33b4d2603b2c",
+    "test-app-v2/routers.py": "003ed51cf2294265b7054fdf1e413af8273cf860c34ea298a8dd9009aa47d4cd",
+    "test-app-v2/main.py": "78fac08cbca5fd6a598c13586fa220b28ed7140121285642d7c2890af3fba88b",
+    "test-app-v1/Dockerfile": "90a1b05bede36a38d7f3762ccb0995dd5133af95cb53aa1928b3a2d661cb2dc1",
+    "test-app-v2/Dockerfile": "3b44cdc69b9bf4dab4d7cdf0bd47f770930bea31e1017f057822ca118b8c49f5",
+    "pyproject.toml": "3d59f474f977be159f0cd3486006cf94ef77c5c19ee2baeb1d02c0ff26cd8706",
+    "uv.lock": "57424cc4ccb925f6c8ff69cab1fc20d8cb314b1a2034e31d25a8df2a4f168c16",
+    "load/generate.py": "fbfb6233478cc3042fe58dfea8b053961e371466f258f7c114f375ed80ff9cab",
+    "load/report.py": "ee27db84edc13504d163debe8c451f6d2b3c61438e63e5e402c19a3e070a6413",
+    "experiments/resources.py": "2e742d0a6cbd420baf9be98151e1b81d4129389ac739bd0196ab05891d799e46",
+    "experiments/run.py": "0b41f1634f12e8fcc2032c94ab03303369ba006862beca4aeba0fa09559bae96",
+    "experiments/analyze.py": "3744a581fd828bf0900f0cd154873671b9d9a7e4e772cc43bcd22ac23e60f763",
+    "k8s/deployment.yaml": "afc1542f65942a1ab7d121b96be67cd265a372f9f786fb1044e88db2d84ef96a",
+    "k8s/namespace.yaml": "9f3a9f374e379806b7b0f4a070dcd5333655595080e30f8002eca4394f953e82",
+    "k8s/service.yaml": "9619893df4fc74e5e093d791e2033811326c560862ba752bb089c27e7cac5767",
+    "k8s/blue-green/green.yaml": "8dbedafec1aae9cf4ca3aaae625acd99bd5f50842c8fa18addda91a6950c05d6",
+    "k8s/blue-green/blue.yaml": "71bd6272ec0a70ce5486677bd3e54c843f484eed02d3484d1c1b6931e06034b1",
+    "k8s/blue-green/service.yaml": "c92a46fdf1e9862b010ea09fa439b7d82203c0a12165862f2815fdc9019da87e",
+    "experiments/metrics-server-patch.yaml": "3e048996a446fe13bbf2f8f9824a5fd2f155b351f0bd7d04cbe900bf03c914aa"
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 384, in run\n    await self.preflight()\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 165, in preflight\n    await self.k(\"-n\", \"kube-system\", \"rollout\", \"status\", \"deployment/metrics-server\", \"--timeout=120s\", timeout=130)\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 77, in k\n    return await self.execute(\"kubectl\", \"--context\", self.context, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/allabaichik/k8s-update-strategies/experiments/run.py\", line 73, in execute\n    raise RuntimeError(f\"{' '.join(map(str, args))}\\n{stderr[-3000:]}\\n{stdout[-1000:]}\")\nRuntimeError: kubectl --context minikube -n kube-system rollout status deployment/metrics-server --timeout=120s\nerror: timed out waiting for the condition\n\nWaiting for deployment \"metrics-server\" rollout to finish: 1 old replicas are pending termination...\n\n",
+  "restoration": "Исходная конфигурация приложений не изменялась.",
+  "finished_at": "2026-12-06T18:14:18.556+00:00"
+}

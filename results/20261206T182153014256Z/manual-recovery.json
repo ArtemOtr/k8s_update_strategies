@@ -1,0 +1,6 @@
+{
+  "verified_at": "2026-12-06T18:41:27.273222+00:00",
+  "deployment_spec_restored": true,
+  "service_selector_restored": true,
+  "reason": "Ручное восстановление после тайм-аутов API в невалидной попытке blue-green-03-attempt-01"
+}

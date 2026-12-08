@@ -1,0 +1,8 @@
+context: minikube
+max_attempts: 1
+namespace: coursework
+old_version_grace_seconds: 2
+profile: minikube
+repeats: 1
+resource_sample_seconds: 1
+update_after_seconds: 3

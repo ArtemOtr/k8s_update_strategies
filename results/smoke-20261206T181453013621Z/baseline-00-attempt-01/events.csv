@@ -1,0 +1,3 @@
+timestamp,elapsed_seconds,event,detail
+2026-12-06T18:15:38.869+00:00,6.9e-05,load_started,
+2026-12-06T18:16:23.801+00:00,44.932075,load_finished,

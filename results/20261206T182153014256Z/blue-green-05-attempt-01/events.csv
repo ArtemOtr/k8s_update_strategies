@@ -1,0 +1,9 @@
+timestamp,elapsed_seconds,event,detail
+2026-12-06T20:06:21.650+00:00,0.0001,load_started,
+2026-12-06T20:06:51.650+00:00,30.000674,update_requested,blue-green
+2026-12-06T20:06:52.041+00:00,30.390725,green_created,
+2026-12-06T20:07:11.262+00:00,49.612462,green_ready,
+2026-12-06T20:07:11.551+00:00,49.901234,service_switched,green
+2026-12-06T20:07:26.873+00:00,65.222988,blue_deleted,
+2026-12-06T20:07:26.873+00:00,65.223056,update_complete,
+2026-12-06T20:07:51.588+00:00,89.938421,load_finished,

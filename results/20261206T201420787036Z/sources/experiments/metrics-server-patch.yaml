@@ -1,0 +1,15 @@
+# Общая настройка измерений, одинаковая для обеих стратегий.
+# Применяется через kubectl patch, а не как отдельный Deployment.
+spec:
+  template:
+    spec:
+      containers:
+        - name: metrics-server
+          args:
+            - --cert-dir=/tmp
+            - --secure-port=4443
+            - --kubelet-preferred-address-types=InternalIP,ExternalIP,Hostname
+            - --kubelet-use-node-status-port
+            - --metric-resolution=10s
+            - --kubelet-request-timeout=5s
+            - --kubelet-insecure-tls

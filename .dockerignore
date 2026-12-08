@@ -1,0 +1,15 @@
+.git/
+.venv/
+.vscode/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.env
+**/.env.*
+.kube/
+.minikube/
+*.log
+results/
+load/*.csv

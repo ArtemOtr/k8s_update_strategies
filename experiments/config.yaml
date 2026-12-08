@@ -1,0 +1,7 @@
+context: minikube
+namespace: coursework
+profile: minikube
+repeats: 5
+update_after_seconds: 30
+old_version_grace_seconds: 15
+resource_sample_seconds: 1

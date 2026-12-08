@@ -1,0 +1,80 @@
+{
+  "trials": [
+    {
+      "name": "baseline-00-attempt-01",
+      "strategy": "baseline",
+      "repeat": 0,
+      "attempt": 1,
+      "directory": "baseline-00-attempt-01",
+      "valid": true,
+      "reason": "",
+      "load_csv": "load/expirement-2026-12-06_18-06-43-053592Z.csv",
+      "planned": 150,
+      "sent": 150,
+      "ok": 150,
+      "failed": 0,
+      "skipped": 0,
+      "outage_estimate_s": 0,
+      "error_series": 0,
+      "versions": {
+        "v1": 150
+      },
+      "errors": {},
+      "p95_ms": 24.26095,
+      "resource_samples": 15,
+      "complete_resource_samples": 15,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 37.254,
+      "cpu_max_millicores": 173.882,
+      "cpu_median_millicores": 173.882,
+      "max_metric_age_s": 22.139
+    },
+    {
+      "name": "recreate-01-attempt-01",
+      "strategy": "recreate",
+      "repeat": 1,
+      "attempt": 1,
+      "directory": "recreate-01-attempt-01",
+      "valid": false,
+      "reason": "не подтверждены ответы обеих версий",
+      "load_csv": "load/expirement-2026-12-06_18-07-43-238627Z.csv",
+      "planned": 150,
+      "sent": 150,
+      "ok": 39,
+      "failed": 111,
+      "skipped": 0,
+      "outage_estimate_s": 11.903,
+      "error_series": 1,
+      "versions": {
+        "v1": 39
+      },
+      "errors": {
+        "ConnectError": 26,
+        "timeout": 85
+      },
+      "p95_ms": 34.017500000000005,
+      "resource_samples": 16,
+      "complete_resource_samples": 6,
+      "max_running_pods": 1,
+      "max_measured_pods": 1,
+      "memory_max_mib": 36.691,
+      "cpu_max_millicores": 195.559,
+      "cpu_median_millicores": 195.559,
+      "max_metric_age_s": 14.332
+    }
+  ],
+  "manifest_volume": {
+    "Recreate": {
+      "objects": 3,
+      "lines": 56,
+      "bytes": 1120
+    },
+    "Blue-Green": {
+      "objects": 4,
+      "lines": 99,
+      "bytes": 2022
+    }
+  },
+  "complete": false
+}
